@@ -1,0 +1,123 @@
+"use client";
+
+import { useState } from "react";
+import FadeIn from "./FadeIn";
+
+export default function Contact() {
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    setStatus("sending");
+    setTimeout(() => {
+      setStatus("sent");
+      (e.target as HTMLFormElement).reset();
+      setTimeout(() => setStatus("idle"), 4000);
+    }, 1500);
+  };
+
+  return (
+    <section id="contact" className="scroll-mt-16 py-20 sm:py-32 md:py-44 border-t border-border/50">
+      <div className="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-10">
+        <div className="grid grid-cols-1 md:grid-cols-[1fr_1.5fr] gap-10 sm:gap-16 md:gap-24">
+          <FadeIn>
+            <p className="text-[10px] sm:text-[11px] font-normal tracking-[0.25em] uppercase text-text-muted mb-4">
+              Contact
+            </p>
+            <h2 className="text-[1.5rem] sm:text-[clamp(1.5rem,3vw,2.5rem)] font-light leading-[1.15] tracking-[-0.01em] mb-4 sm:mb-6">
+              Need Something?
+            </h2>
+            <p className="text-[13px] sm:text-[14px] font-light leading-[1.85] text-text-secondary max-w-sm mb-8 sm:mb-10">
+              if you need something built or you want to work together on
+              something or you just want to talk about operating systems at
+              3am im probably awake anyway so just message me.
+            </p>
+
+            <div className="space-y-3 sm:space-y-4">
+              <div>
+                <p className="text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-1">
+                  GitHub
+                </p>
+                <a
+                  href="https://github.com/nullsec8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[12px] sm:text-[13px] font-light text-text-secondary hover:text-text-primary transition-colors duration-300"
+                >
+                  github.com/nullsec8
+                </a>
+              </div>
+              <div>
+                <p className="text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-1">
+                  Email
+                </p>
+                <p className="text-[12px] sm:text-[13px] font-light text-text-secondary">
+                  nullsec8@proton.me
+                </p>
+              </div>
+              <div>
+                <p className="text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-1">
+                  Status
+                </p>
+                <p className="text-[12px] sm:text-[13px] font-light text-text-secondary">
+                  probably awake. probably coding.
+                </p>
+              </div>
+            </div>
+          </FadeIn>
+
+          <FadeIn delay={0.15}>
+            <form onSubmit={handleSubmit} className="space-y-6 sm:space-y-8">
+              <div>
+                <label className="block text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-2 sm:mb-3">
+                  Name
+                </label>
+                <input
+                  type="text"
+                  required
+                  className="w-full bg-transparent border-b border-border focus:border-text-muted text-[13px] sm:text-[14px] font-light text-text-primary py-3 outline-none transition-colors duration-300 placeholder:text-text-muted/50"
+                  placeholder="your name"
+                />
+              </div>
+
+              <div>
+                <label className="block text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-2 sm:mb-3">
+                  Email
+                </label>
+                <input
+                  type="email"
+                  required
+                  className="w-full bg-transparent border-b border-border focus:border-text-muted text-[13px] sm:text-[14px] font-light text-text-primary py-3 outline-none transition-colors duration-300 placeholder:text-text-muted/50"
+                  placeholder="your@email.com"
+                />
+              </div>
+
+              <div>
+                <label className="block text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-2 sm:mb-3">
+                  What do you need?
+                </label>
+                <textarea
+                  required
+                  rows={5}
+                  className="w-full bg-transparent border-b border-border focus:border-text-muted text-[13px] sm:text-[14px] font-light text-text-primary py-3 outline-none transition-colors duration-300 resize-none placeholder:text-text-muted/50"
+                  placeholder="just tell me whats up"
+                />
+              </div>
+
+              <button
+                type="submit"
+                disabled={status === "sending"}
+                className="px-6 sm:px-8 py-3 border border-border text-[10px] sm:text-[11px] font-normal tracking-[0.2em] uppercase text-text-secondary hover:text-text-primary hover:border-text-secondary transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed w-full sm:w-auto text-center"
+              >
+                {status === "idle" && "Send"}
+                {status === "sending" && "Sending..."}
+                {status === "sent" && "Sent - Thanks"}
+                {status === "error" && "Error - Try Again"}
+              </button>
+            </form>
+          </FadeIn>
+        </div>
+      </div>
+    </section>
+  );
+}
