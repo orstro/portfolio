@@ -36,6 +36,14 @@ export default function Footer() {
               >
                 TryHackMe
               </a>
+              <a
+                href="https://discord.com/users/nullsec8"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[10px] sm:text-[11px] font-normal tracking-[0.15em] uppercase text-text-muted hover:text-text-secondary transition-colors duration-300"
+              >
+                Discord
+              </a>
             </div>
           </div>
 
