@@ -3,8 +3,6 @@
 import { useState } from "react";
 import FadeIn from "./FadeIn";
 
-const WEBHOOK_URL = process.env.NEXT_PUBLIC_DISCORD_WEBHOOK_URL!;
-
 export default function Contact() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
 
@@ -19,24 +17,10 @@ export default function Contact() {
     const message = formData.get("message") as string;
 
     try {
-      const res = await fetch(WEBHOOK_URL, {
+      const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          embeds: [
-            {
-              title: "New Contact Form Submission",
-              color: 0x5e6559,
-              fields: [
-                { name: "Name", value: name, inline: true },
-                { name: "Email", value: email, inline: true },
-                { name: "Message", value: message },
-              ],
-              footer: { text: "nullsec8 portfolio" },
-              timestamp: new Date().toISOString(),
-            },
-          ],
-        }),
+        body: JSON.stringify({ name, email, message }),
       });
 
       if (!res.ok) throw new Error();
