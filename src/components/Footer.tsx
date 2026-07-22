@@ -15,7 +15,7 @@ export default function Footer() {
                 nullsec8
               </p>
               <p className="text-[10px] sm:text-[11px] font-light text-text-muted">
-                17yr old who builds things instead of sleeping.
+                systems &amp; security
               </p>
             </div>
 
@@ -28,15 +28,23 @@ export default function Footer() {
               >
                 GitHub
               </a>
+              <a
+                href="https://tryhackme.com/p/NullSec8"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[10px] sm:text-[11px] font-normal tracking-[0.15em] uppercase text-text-muted hover:text-text-secondary transition-colors duration-300"
+              >
+                TryHackMe
+              </a>
             </div>
           </div>
 
           <div className="mt-8 sm:mt-10 pt-6 sm:pt-8 border-t border-border/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4">
             <p className="text-[9px] sm:text-[10px] font-light text-text-muted">
-              &copy; {year} nullsec8
+              &copy; {year} nullsec8. all rights reserved.
             </p>
             <p className="text-[9px] sm:text-[10px] font-light text-text-muted">
-              i should be studying right now but im not.
+              built with Next.js
             </p>
           </div>
         </FadeIn>

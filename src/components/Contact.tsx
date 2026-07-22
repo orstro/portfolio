@@ -25,12 +25,11 @@ export default function Contact() {
               Contact
             </p>
             <h2 className="text-[1.5rem] sm:text-[clamp(1.5rem,3vw,2.5rem)] font-light leading-[1.15] tracking-[-0.01em] mb-4 sm:mb-6">
-              Need Something?
+              Get in Touch
             </h2>
             <p className="text-[13px] sm:text-[14px] font-light leading-[1.85] text-text-secondary max-w-sm mb-8 sm:mb-10">
-              if you need something built or you want to work together on
-              something or you just want to talk about operating systems at
-              3am im probably awake anyway so just message me.
+              open to collaboration, freelance work, or just a conversation
+              about systems programming. feel free to reach out.
             </p>
 
             <div className="space-y-3 sm:space-y-4">
@@ -57,10 +56,23 @@ export default function Contact() {
               </div>
               <div>
                 <p className="text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-1">
+                  TryHackMe
+                </p>
+                <a
+                  href="https://tryhackme.com/p/NullSec8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[12px] sm:text-[13px] font-light text-text-secondary hover:text-text-primary transition-colors duration-300"
+                >
+                  tryhackme.com/p/NullSec8
+                </a>
+              </div>
+              <div>
+                <p className="text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-1">
                   Status
                 </p>
                 <p className="text-[12px] sm:text-[13px] font-light text-text-secondary">
-                  probably awake. probably coding.
+                  available for opportunities
                 </p>
               </div>
             </div>
@@ -100,7 +112,7 @@ export default function Contact() {
                   required
                   rows={5}
                   className="w-full bg-transparent border-b border-border focus:border-text-muted text-[13px] sm:text-[14px] font-light text-text-primary py-3 outline-none transition-colors duration-300 resize-none placeholder:text-text-muted/50"
-                  placeholder="just tell me whats up"
+                  placeholder="describe your project or idea"
                 />
               </div>
 

@@ -8,55 +8,55 @@ const projects = [
     title: "mini-os",
     language: "C",
     description:
-      "an OS i made. it boots. it runs stuff. i dont really know what im doing with it yet but it exists and it works sometimes.",
+      "hobby OS kernel. boots, runs basic processes, handles memory. still a work in progress but functional.",
   },
   {
     title: "ShellHub",
     language: "HTML",
     description:
-      "reverse shell manager. web based. you open it and manage shells. somehow 5 people starred it on github which is 5 more than i expected.",
+      "web-based reverse shell manager. interface for managing multiple reverse shell sessions from one dashboard.",
   },
   {
     title: "CatchMeVm",
     language: "JavaScript",
     description:
-      "browser VM that runs TinyCore Linux in a tab. code, compile, debug. all in your browser. i dont fully understand how it works either.",
+      "browser-based VM running TinyCore Linux via WebAssembly. compile and debug entirely in the browser.",
   },
   {
     title: "3D-Centripetal-Centrifugal-Force-Simulation",
     language: "C++ / OpenGL",
     description:
-      "physics sim with 3D visuals. made it because my physics teacher showed a powerpoint and i thought i could do better.",
+      "real-time 3D physics simulation demonstrating centripetal and centrifugal forces with interactive controls.",
   },
   {
     title: "AL-Payload",
     language: "Python",
     description:
-      "ethical hacking tool. i made it to learn how exploits work. not for doing anything illegal. probably.",
+      "ethical hacking framework for learning exploit development. built for educational purposes and security research.",
   },
   {
     title: "PrivacyMonitor",
     language: "C#",
     description:
-      "browser that blocks trackers. WPF app. its not pretty but it works and thats what matters.",
+      "WPF desktop application that monitors and blocks browser trackers in real time.",
   },
   {
     title: "SpinForce-Simulator",
     language: "React / Three.js",
     description:
-      "another physics sim but this one is in the browser with three.js. i like making things spin apparently.",
+      "browser-based 3D physics simulator built with Three.js. visualizes rotational and centripetal forces.",
   },
   {
     title: "techtregu",
     language: "JavaScript",
     description:
-      "marketplace for selling computer stuff. full stack. i built the whole thing. nobody uses it but its there.",
+      "full-stack marketplace for buying and selling computer hardware. product listings, user auth, and payments.",
   },
   {
     title: "vcvcvc",
     language: "Python",
     description:
-      "terminal voice chat between two people. it works over the internet. i dont know why i made this but here we are.",
+      "peer-to-peer terminal voice chat. real-time audio communication between two users over a network connection.",
   },
 ];
 
@@ -72,8 +72,8 @@ export default function Work() {
             Stuff I&apos;ve Built
           </h2>
           <p className="text-[13px] sm:text-[14px] font-light leading-[1.85] text-text-secondary max-w-lg mb-10 sm:mb-16">
-            no portfolio fluff. just stuff i made because i wanted to or
-            because someone said i couldnt.
+            a selection of projects i built to learn, explore, or just because
+            i wanted to see if i could.
           </p>
         </FadeIn>
 

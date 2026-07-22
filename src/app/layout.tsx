@@ -11,10 +11,10 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "nullsec8",
   description:
-    "17yr old CS student. building an OS for no reason. making games. school teaches me nothing so i teach myself.",
+    "CS student from Kosovo focused on systems programming, cybersecurity, and CTF competitions.",
   openGraph: {
     title: "nullsec8",
-    description: "17yr old CS student. building things school won't teach me.",
+    description: "CS student from Kosovo focused on systems programming, cybersecurity, and CTF competitions.",
     type: "website",
   },
 };

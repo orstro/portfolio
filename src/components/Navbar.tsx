@@ -6,7 +6,6 @@ import { motion, AnimatePresence } from "framer-motion";
 const navLinks = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
-  { label: "Work", href: "#work" },
   { label: "Music", href: "#music" },
   { label: "Contact", href: "#contact" },
 ];
@@ -75,6 +74,14 @@ export default function Navbar() {
           >
             GitHub
           </a>
+          <a
+            href="https://tryhackme.com/p/NullSec8"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[11px] font-normal tracking-[0.15em] uppercase text-text-secondary hover:text-text-primary transition-colors duration-300"
+          >
+            TryHackMe
+          </a>
         </div>
 
         {/* Mobile hamburger - bigger touch target */}
@@ -130,6 +137,15 @@ export default function Navbar() {
                 className="text-[12px] sm:text-[13px] font-normal tracking-[0.15em] uppercase text-text-secondary hover:text-text-primary transition-colors duration-300 min-h-[44px] flex items-center"
               >
                 GitHub
+              </a>
+              <a
+                href="https://tryhackme.com/p/NullSec8"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setMobileOpen(false)}
+                className="text-[12px] sm:text-[13px] font-normal tracking-[0.15em] uppercase text-text-secondary hover:text-text-primary transition-colors duration-300 min-h-[44px] flex items-center"
+              >
+                TryHackMe
               </a>
             </div>
           </motion.div>

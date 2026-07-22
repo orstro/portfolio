@@ -3,27 +3,20 @@
 import FadeIn from "./FadeIn";
 
 const bands = [
-  { name: "Iggy Pop", note: "the best to ever do it" },
-  { name: "Sonic Youth", note: "turns out noise can be music" },
-  { name: "Fugazi", note: "15 bucks little man" },
-  { name: "The Clash", note: "punk but they actually had talent" },
-  { name: "Radiohead", note: "OK Computer is my personality" },
-  { name: "Nirvana", note: "yeah everyone says this but theyre good" },
-  { name: "Joy Division", note: "certainly a band" },
-  { name: "Black Flag", note: "my war is the best punk album ever" },
-  { name: "Pixies", note: "where is my mind is overrated but theyre not" },
-  { name: "Slint", note: "spiderland. thats it." },
-  { name: "My Bloody Valentine", note: "if you hear lyrics youre playing it wrong" },
-  { name: "Godspeed You! Black Emperor", note: "end of the world music" },
-  { name: "Portishead", note: "trippy but sad" },
-  { name: "Massive Attack", note: "mezzanine is perfect fight me" },
-];
-
-const playlists = [
-  { time: "3am coding", mood: "Radiohead, Godspeed, Slint" },
-  { time: "morning cigarette", mood: "Iggy Pop, Clash, Fugazi" },
-  { time: "walking home drunk", mood: "Sonic Youth, Joy Division, Massive Attack" },
-  { time: "dont want to be alive hours", mood: "Portishead, MBV, Nirvana" },
+  { name: "Iggy Pop", note: "raw energy, unmatched influence" },
+  { name: "Sonic Youth", note: "noise as an art form" },
+  { name: "Fugazi", note: "independent done right" },
+  { name: "The Clash", note: "punk with range and depth" },
+  { name: "Radiohead", note: "OK Computer changed everything" },
+  { name: "Nirvana", note: "defining a generation" },
+  { name: "Joy Division", note: "atmosphere in its purest form" },
+  { name: "Black Flag", note: "my war is the best punk album" },
+  { name: "Pixies", note: "where is my mind is overrated, the band is not" },
+  { name: "Slint", note: "spiderland. that's it." },
+  { name: "My Bloody Valentine", note: "texture over lyrics, always" },
+  { name: "Godspeed You! Black Emperor", note: "cinematic post-rock at its finest" },
+  { name: "Portishead", note: "trip-hop done perfectly" },
+  { name: "Massive Attack", note: "mezzanine is a flawless album" },
 ];
 
 export default function Music() {
@@ -39,23 +32,9 @@ export default function Music() {
               What I Listen To
             </h2>
             <p className="text-[13px] sm:text-[14px] font-light leading-[1.85] text-text-secondary max-w-sm">
-              if it sounds like the world ending but prettier im probably into
-              it. i dont know what half these genres are called. i just like
-              how they sound.
+              mostly post-punk, shoegaze, and trip-hop. if it's atmospheric
+              and layered, i'm probably into it.
             </p>
-
-            <div className="mt-8 sm:mt-10 space-y-2 sm:space-y-3">
-              {playlists.map((p) => (
-                <div key={p.time} className="py-2 sm:py-3 border-b border-border/30">
-                  <p className="text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-1">
-                    {p.time}
-                  </p>
-                  <p className="text-[12px] sm:text-[13px] font-light text-text-secondary">
-                    {p.mood}
-                  </p>
-                </div>
-              ))}
-            </div>
           </FadeIn>
 
           <FadeIn delay={0.15}>
@@ -73,17 +52,6 @@ export default function Music() {
                   </span>
                 </div>
               ))}
-            </div>
-
-            <div className="mt-10 sm:mt-12 p-5 sm:p-6 border border-border/30">
-              <p className="text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-3">
-                Now Playing
-              </p>
-              <p className="text-[13px] sm:text-[14px] font-light text-text-secondary">
-                probably OK Computer for the thousandth time. or if im feeling
-                particularly terrible, Portishead. either way its on repeat
-                and im not paying attention to anything else.
-              </p>
             </div>
           </FadeIn>
         </div>

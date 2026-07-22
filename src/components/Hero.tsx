@@ -26,16 +26,16 @@ export default function Hero() {
           transition={{ duration: 1.2, delay: 0.6, ease: [0.25, 0.1, 0.25, 1] }}
         >
           <p className="text-[10px] sm:text-[11px] font-normal tracking-[0.25em] uppercase text-text-secondary mb-3 sm:mb-4">
-            17yr old CS student who actually builds things
+            CS student / cybersecurity / builder
           </p>
           <h1 className="text-[1.75rem] sm:text-[clamp(2rem,5vw,4rem)] font-light leading-[1.1] tracking-[-0.01em] text-text-primary max-w-2xl">
-            School teaches me nothing.
+            Building systems from
             <br />
-            So I teach myself.
+            the ground up.
           </h1>
           <p className="mt-4 sm:mt-6 text-[13px] sm:text-[14px] font-light leading-relaxed text-text-secondary max-w-md">
-            smoke a lot. code a lot. built an OS for no reason. idk what im
-            doing but it seems to be working.
+            operating systems, game engines, and security tools — built with
+            curiosity and a lot of late nights.
           </p>
 
           <motion.a

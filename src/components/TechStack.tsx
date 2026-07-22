@@ -84,11 +84,9 @@ export default function TechStack() {
                   How I Learn
                 </p>
                 <p className="text-[13px] sm:text-[14px] font-light leading-[1.85] text-text-secondary">
-                  stack overflow, youtube tutorials at 3am, reading docs i
-                  dont understand, breaking things, fixing them, breaking them
-                  again. school teaches me the theory. the internet teaches me
-                  everything else. id say my learning process is 10% understanding
-                  and 90% google.
+                  hands-on projects, official documentation, open source
+                  contributions, and security CTFs. i learn best by building,
+                  breaking, and rebuilding.
                 </p>
               </div>
             </div>
