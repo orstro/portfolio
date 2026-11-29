@@ -21,7 +21,7 @@ export default function ScrollToTop() {
           exit={{ opacity: 0, y: 10 }}
           transition={{ duration: 0.3 }}
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="fixed bottom-5 right-5 sm:bottom-6 sm:left-6 z-50 w-10 h-10 sm:w-10 sm:h-10 border border-border/50 bg-bg-elevated/80 backdrop-blur-sm flex items-center justify-center text-text-muted hover:text-text-primary hover:border-text-muted transition-all duration-300"
+          className="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 w-10 h-10 sm:w-10 sm:h-10 border border-border/50 bg-bg-elevated/80 backdrop-blur-sm flex items-center justify-center text-text-muted hover:text-text-primary hover:border-text-muted transition-all duration-300"
           aria-label="Scroll to top"
         >
           <svg

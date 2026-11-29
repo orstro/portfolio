@@ -1,38 +1,8 @@
-"use client";
-
-import { useState } from "react";
 import FadeIn from "./FadeIn";
 
+const EMAIL = "nullsec8@proton.me";
+
 export default function Contact() {
-  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setStatus("sending");
-
-    const form = e.target as HTMLFormElement;
-    const formData = new FormData(form);
-    const name = formData.get("name") as string;
-    const email = formData.get("email") as string;
-    const message = formData.get("message") as string;
-
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, message }),
-      });
-
-      if (!res.ok) throw new Error();
-      setStatus("sent");
-      form.reset();
-      setTimeout(() => setStatus("idle"), 4000);
-    } catch {
-      setStatus("error");
-      setTimeout(() => setStatus("idle"), 4000);
-    }
-  };
-
   return (
     <section id="contact" className="scroll-mt-16 py-20 sm:py-32 md:py-44 border-t border-border/50">
       <div className="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-10">
@@ -67,9 +37,12 @@ export default function Contact() {
                 <p className="text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-1">
                   Email
                 </p>
-                <p className="text-[12px] sm:text-[13px] font-light text-text-secondary">
-                  nullsec8@proton.me
-                </p>
+                <a
+                  href={`mailto:${EMAIL}`}
+                  className="text-[12px] sm:text-[13px] font-light text-text-secondary hover:text-text-primary transition-colors duration-300"
+                >
+                  {EMAIL}
+                </a>
               </div>
               <div>
                 <p className="text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-1">
@@ -109,57 +82,37 @@ export default function Contact() {
           </FadeIn>
 
           <FadeIn delay={0.15}>
-            <form onSubmit={handleSubmit} className="space-y-6 sm:space-y-8">
+            <div className="h-full border border-border/30 p-6 sm:p-8 flex flex-col justify-between">
               <div>
-                <label className="block text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-2 sm:mb-3">
-                  Name
-                </label>
-                <input
-                  type="text"
-                  name="name"
-                  required
-                  className="w-full bg-transparent border-b border-border focus:border-text-muted text-[13px] sm:text-[14px] font-light text-text-primary py-3 outline-none transition-colors duration-300 placeholder:text-text-muted/50"
-                  placeholder="your name"
-                />
+                <p className="text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-3">
+                  Prefer email?
+                </p>
+                <p className="text-[15px] sm:text-[17px] font-light text-text-primary break-all">
+                  {EMAIL}
+                </p>
+                <p className="mt-4 text-[13px] sm:text-[14px] font-light leading-[1.85] text-text-secondary max-w-md">
+                  tell me what you&apos;re working on, what you want to build,
+                  or just say hi. I read everything.
+                </p>
               </div>
 
-              <div>
-                <label className="block text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-2 sm:mb-3">
-                  Email
-                </label>
-                <input
-                  type="email"
-                  name="email"
-                  required
-                  className="w-full bg-transparent border-b border-border focus:border-text-muted text-[13px] sm:text-[14px] font-light text-text-primary py-3 outline-none transition-colors duration-300 placeholder:text-text-muted/50"
-                  placeholder="your@email.com"
-                />
+              <div className="mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4">
+                <a
+                  href={`mailto:${EMAIL}?subject=Hello%20from%20your%20portfolio`}
+                  className="px-6 py-3 border border-border text-[10px] sm:text-[11px] font-normal tracking-[0.2em] uppercase text-text-secondary hover:text-text-primary hover:border-text-secondary transition-all duration-300 text-center"
+                >
+                  Send an Email &rarr;
+                </a>
+                <a
+                  href="https://discord.com/users/nullsec8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 py-3 border border-border/50 text-[10px] sm:text-[11px] font-normal tracking-[0.2em] uppercase text-text-muted hover:text-text-primary hover:border-text-secondary transition-all duration-300 text-center"
+                >
+                  Message on Discord
+                </a>
               </div>
-
-              <div>
-                <label className="block text-[9px] sm:text-[10px] font-normal tracking-[0.2em] uppercase text-text-muted mb-2 sm:mb-3">
-                  What do you need?
-                </label>
-                <textarea
-                  name="message"
-                  required
-                  rows={5}
-                  className="w-full bg-transparent border-b border-border focus:border-text-muted text-[13px] sm:text-[14px] font-light text-text-primary py-3 outline-none transition-colors duration-300 resize-none placeholder:text-text-muted/50"
-                  placeholder="describe your project or idea"
-                />
-              </div>
-
-              <button
-                type="submit"
-                disabled={status === "sending"}
-                className="px-6 sm:px-8 py-3 border border-border text-[10px] sm:text-[11px] font-normal tracking-[0.2em] uppercase text-text-secondary hover:text-text-primary hover:border-text-secondary transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed w-full sm:w-auto text-center"
-              >
-                {status === "idle" && "Send"}
-                {status === "sending" && "Sending..."}
-                {status === "sent" && "Sent - Thanks"}
-                {status === "error" && "Error - Try Again"}
-              </button>
-            </form>
+            </div>
           </FadeIn>
         </div>
       </div>

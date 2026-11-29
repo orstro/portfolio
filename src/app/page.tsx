@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import TechStack from "@/components/TechStack";
+import Work from "@/components/Work";
 import Music from "@/components/Music";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -16,6 +17,7 @@ export default function Home() {
         <Hero />
         <About />
         <TechStack />
+        <Work />
         <Music />
         <Contact />
         <Footer />

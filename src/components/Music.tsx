@@ -32,8 +32,8 @@ export default function Music() {
               What I Listen To
             </h2>
             <p className="text-[13px] sm:text-[14px] font-light leading-[1.85] text-text-secondary max-w-sm">
-              mostly post-punk, shoegaze, and trip-hop. if it's atmospheric
-              and layered, i'm probably into it.
+              mostly post-punk, shoegaze, and trip-hop. if it&apos;s atmospheric
+              and layered, i&apos;m probably into it.
             </p>
           </FadeIn>
 

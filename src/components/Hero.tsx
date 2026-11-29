@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { basePath } from "@/lib/basePath";
 
 export default function Hero() {
   return (
@@ -10,7 +11,7 @@ export default function Hero() {
     >
       <div className="absolute inset-0">
         <img
-          src="/background.webp"
+          src={`${basePath}/background.webp`}
           alt=""
           className="absolute inset-0 w-full h-full object-cover object-center"
           style={{ filter: "brightness(0.8)" }}
@@ -39,13 +40,13 @@ export default function Hero() {
           </p>
 
           <motion.a
-            href="#about"
+            href="#work"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 1.2 }}
             className="inline-block mt-8 sm:mt-10 px-6 sm:px-7 py-3 border border-border text-[11px] font-normal tracking-[0.2em] uppercase text-text-secondary hover:text-text-primary hover:border-text-secondary transition-all duration-300"
           >
-            See What I Do
+            See My Work
           </motion.a>
         </motion.div>
       </div>

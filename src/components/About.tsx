@@ -1,6 +1,7 @@
 "use client";
 
 import FadeIn from "./FadeIn";
+import { basePath } from "@/lib/basePath";
 
 export default function About() {
   return (
@@ -20,12 +21,12 @@ export default function About() {
 
             <div className="mt-6 sm:mt-8 flex flex-row items-center sm:items-start gap-2 sm:gap-4">
               <img
-                src="/smoke.gif"
+                src={`${basePath}/smoke.gif`}
                 alt=""
                 className="w-24 h-24 sm:w-36 sm:h-36 md:w-44 md:h-44 lg:w-56 lg:h-56 object-contain"
               />
               <img
-                src="/vodka.gif"
+                src={`${basePath}/vodka.gif`}
                 alt=""
                 className="w-24 h-24 sm:w-36 sm:h-36 md:w-44 md:h-44 lg:w-56 lg:h-56 object-contain"
               />
@@ -35,29 +36,29 @@ export default function About() {
           <FadeIn delay={0.15}>
             <div className="space-y-4 sm:space-y-6 text-[14px] sm:text-[15px] font-light leading-[1.85] text-text-secondary">
               <p>
-                i'm a 17-year-old CS student from Kosovo with a focus on
+                i&apos;m a 17-year-old CS student from Kosovo with a focus on
                 systems programming and cybersecurity. while class covers
                 the basics, most of my learning happens outside — building
                 real projects and working through challenges on my own.
               </p>
               <p>
-                i'm the creator of mini-os, a hobby kernel written in C that
+                i&apos;m the creator of mini-os, a hobby kernel written in C that
                 boots, manages memory, and runs basic processes. understanding
                 how operating systems work at the hardware level is what drove
                 me to build it.
               </p>
               <p>
-                cybersecurity is where i spend most of my time now. i'm ranked
+                cybersecurity is where i spend most of my time now. i&apos;m ranked
                 #1 in Kosovo on TryHackMe, where i practice daily across
                 topics like network exploitation, privilege escalation, and
                 reverse engineering. i learn by doing, and security gives me
                 a new problem to solve every day.
               </p>
               <p>
-                beyond that, i've built a browser-based Linux VM, a reverse
+                beyond that, i&apos;ve built a browser-based Linux VM, a reverse
                 shell manager, an ethical hacking framework, a physics
                 simulator, a terminal voice chat app, and a full-stack
-                hardware marketplace. i'm always working on something.
+                hardware marketplace. i&apos;m always working on something.
               </p>
             </div>
 
